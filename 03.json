@@ -1,0 +1,703 @@
+{
+  "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/mi.jar;md5;b1f59b2a269c8760d78e94e881fd1b74",
+  "sites": [
+    {
+      "key": "新_JinPai",
+      "name": "新 金牌秒播",
+      "type": 3,
+      "api": "csp_JinPai",
+      "searchable": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_drpy_js_豆瓣",
+      "name": "新 豆瓣排行",
+      "type": 3,
+      "api": "csp_Douban",
+      "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
+      "indexs": 1
+    },
+    {
+      "key": "新_Gz360",
+      "name": "新 瓜子秒播",
+      "type": 3,
+      "api": "csp_Gz360",
+      "searchable": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_4kcz",
+      "name": "新 厂长秒播",
+      "type": 3,
+      "api": "csp_Cz4k",
+      "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_AppDramaPingguo",
+      "name": "新 苹果1080P",
+      "type": 3,
+      "api": "csp_AppDrama",
+      "ext": {
+        "appName": "小苹果",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "1",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_AppRJ",
+      "name": "新 热播高清",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "ext": {
+        "url": "http://v.rbotv.cn",
+        "block": [
+          "线路二(点击切换)",
+          "CO4K"
+        ]
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_Jianpian",
+      "name": "新 荐片1080P",
+      "type": 3,
+      "api": "csp_Jianpian",
+      "ext": {
+        "site": "https://api.ztcgi.com"
+      },
+      "searchable": 1,
+      "quickSearch": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_YunDuo",
+      "name": "新 大鹅1080P",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "ext": {
+        "host": "https://323433ssdfd.top",
+        "block": [
+          "PO蓝光",
+          "CO4K",
+          "ZJ4k",
+          "NB蓝光"
+        ]
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_DongPian",
+      "name": "新 懂片秒播",
+      "type": 3,
+      "api": "csp_DongPian",
+      "searchable": 1,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_DyXia",
+      "name": "新 影侠影视",
+      "type": 3,
+      "api": "csp_DyXia",
+      "ext": "{\"blockedFroms\":[\"4K\"]}",
+      "searchable": 1,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_Dubk",
+      "name": "新 杜北秒播",
+      "type": 3,
+      "api": "csp_Dubk",
+      "searchable": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_橘子",
+      "name": "新 橘子影视",
+      "type": 3,
+      "api": "csp_AppDramaV5",
+      "ext": {
+        "appName": "橘汁",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.asjdhjhd.mgd.p3",
+        "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
+        "version": "3.0.7.0",
+        "decrypt": "1"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_AppV7_Dsx",
+      "name": "新 师兄影视",
+      "type": 3,
+      "api": "csp_DaShiXiong",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_Gulu",
+      "name": "新 咕噜影视",
+      "type": 3,
+      "api": "csp_Gulu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_KuKuMusic",
+      "name": "新 库库音乐",
+      "type": 3,
+      "api": "csp_KuKuMusic",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "oval",
+        "ratio": 1
+      },
+      "indexs": 1
+    },
+    {
+      "key": "新_AppTd",
+      "name": "新 糖豆舞蹈",
+      "type": 3,
+      "api": "csp_AppTd",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_戏 曲",
+      "name": "新 国粹戏曲",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/Blixq.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_相声小品",
+      "name": "新 相声小品",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/Blixs.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_演唱会",
+      "name": "新 演唱会MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/演唱会.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_MTV",
+      "name": "新 明星MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/MTV.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_哔哩哔哩",
+      "name": "新 哔哩大全",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/Bili.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_csp_Bili短剧",
+      "name": "新 哔哩短剧",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "新_影视解说",
+      "name": "新 影视解说",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://z.qiqiv.cn/666/json/影视解说.json",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "肥_csp_Jpys",
+      "name": "肥 金牌影视",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://y2s52n7.com",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_豆瓣",
+      "name": "肥 QQ频道肥猫宝贝",
+      "type": 3,
+      "api": "csp_DoubanP",
+      "searchable": 0,
+      "indexs": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "肥_豆瓣预告",
+      "name": "肥 豆瓣预告",
+      "type": 3,
+      "api": "csp_YGP",
+      "playerType": 2,
+      "searchable": 0,
+      "indexs": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "肥_潮流",
+      "name": "肥 潮流APP",
+      "type": 3,
+      "api": "csp_AppRJP",
+      "ext": "http://v.rbotv.cn",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_肥猫",
+      "name": "肥 肥猫APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_干饭",
+      "name": "肥 干饭APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "小苹果",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "0"
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_光盘",
+      "name": "肥 光盘APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_行动",
+      "name": "肥 行动APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "华谊",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.lxf.sncgtzxyx",
+        "host": "",
+        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+        "version": "6.0.0.1",
+        "decrypt": "1"
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_再来",
+      "name": "肥 再来APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "电影天堂",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.dytiantang.one",
+        "host": "",
+        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+        "version": "3.0.0.7",
+        "decrypt": "0"
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_一碗",
+      "name": "肥 一碗APP",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "橘汁",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.mxj.wylcjbxyx",
+        "host": "",
+        "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+        "version": "3.0.2.4",
+        "decrypt": "1"
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_韩圈",
+      "name": "肥 韩圈 APP",
+      "type": 3,
+      "api": "csp_Hxq",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_一起",
+      "name": "肥 一起APP",
+      "type": 3,
+      "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "indexs": 1
+    },
+    {
+      "key": "肥_咕噜",
+      "name": "肥 咕噜APP",
+      "type": 3,
+      "api": "csp_GuluP",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "肥_蔬菜",
+      "name": "肥 蔬菜APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_荐片",
+      "name": "肥 荐片影视",
+      "type": 3,
+      "api": "csp_JianpianP",
+      "ext": "https://api.ztcgi.com",
+      "playerType": "2",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_SaoHuo",
+      "name": "肥 火火影视",
+      "type": 3,
+      "api": "csp_SaoHuo",
+      "ext": "https://shdy5.us",
+      "playerType": 2,
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_Gz360",
+      "name": "肥 瓜子影视",
+      "type": 3,
+      "api": "csp_Gz360P",
+      "playerType": 2,
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_SP360",
+      "name": "肥 360官源",
+      "type": 3,
+      "api": "csp_SP360",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_Bili",
+      "name": "肥 哔哩合集",
+      "type": 3,
+      "api": "csp_BiliP",
+      "ext": {
+        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt",
+        "cookie": ""
+      },
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_Dm84",
+      "name": "肥 动漫巴士",
+      "type": 3,
+      "api": "csp_Dm84",
+      "ext": "https://dm84.net",
+      "playerType": "2",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_方舟",
+      "name": "肥 方舟动漫",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": "https://www.cyfz.top|e72cdfd629e8895d",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_番薯",
+      "name": "肥 番薯动漫",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": "https://app.omofun1.top|66dc309cbeeca454",
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_FirstAid",
+      "name": "肥 急救教学",
+      "type": 3,
+      "api": "csp_FirstAid",
+      "searchable": 0,
+      "quickSearch": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 3.8
+      },
+      "indexs": 1
+    },
+    {
+      "key": "肥_酷狗",
+      "name": "肥 酷狗音乐",
+      "type": 3,
+      "api": "csp_Kugou",
+      "ext": {
+        "classes": [
+          {
+            "type_name": "酷狗",
+            "type_id": "kugou"
+          }
+        ]
+      },
+      "playerType": 2,
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_MTV",
+      "name": "肥 明星MV",
+      "type": 3,
+      "api": "csp_BiliP",
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull",
+        "cookie": ""
+      },
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_看球",
+      "name": "肥 看球直播",
+      "type": 3,
+      "api": "csp_Kanqiu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      },
+      "indexs": 1
+    },
+    {
+      "key": "肥_瓜子",
+      "name": "肥 瓜子体育",
+      "type": 3,
+      "api": "csp_GuaziTY",
+      "timeout": 12,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1
+    },
+    {
+      "key": "肥_csp_少儿",
+      "name": "肥 少儿教育",
+      "type": 3,
+      "api": "csp_BiliP",
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/1903b-eb0f1675-2437-4e72-bcf0-427b1626d79fnull",
+        "cookie": ""
+      },
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_小学",
+      "name": "肥 小学课堂",
+      "type": 3,
+      "api": "csp_BiliP",
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/a1140-144855fe-3eaa-44f3-b689-6812c233de54null",
+        "cookie": ""
+      },
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_初中",
+      "name": "肥 初中课堂",
+      "type": 3,
+      "api": "csp_BiliP",
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/ba156-73e16cad-8257-4f33-b8c0-e051e72e546dnull",
+        "cookie": ""
+      },
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "肥_csp_高中",
+      "name": "肥 高中课堂",
+      "type": 3,
+      "api": "csp_BiliP",
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/e44b3-4a82ab48-e014-49b2-bb66-ee5207e8f195null",
+        "cookie": ""
+      },
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "indexs": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  ]
+}
