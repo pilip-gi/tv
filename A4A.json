@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix夸父AI瓜子看球>",
+      "name": "片单 Fix夸父AI瓜子看球",
       "type": 3,
       "api": "csp_DouDouGuard",
       "searchable": 0,
@@ -14,7 +14,7 @@
     },
     {
       "key": "玩偶",
-      "name": "👽玩偶哥哥┃4K弹幕",
+      "name": "玩偶哥哥4K弹幕",
       "type": 3,
       "api": "csp_WoGGGuard",
       "searchable": 1,
@@ -28,7 +28,7 @@
     },
     {
       "key": "alllive",
-      "name": "🎮一直播┃直播",
+      "name": "一直播直播",
       "type": 3,
       "api": "csp_AllliveGuard",
       "searchable": 0,
@@ -41,7 +41,7 @@
     },
     {
       "key": "MTV1",
-      "name": "🎙️易听┃音乐",
+      "name": "易听音乐",
       "type": 3,
       "api": "csp_MusicGuard",
       "searchable": 0,
@@ -53,7 +53,7 @@
     },
     {
       "key": "爱刷",
-      "name": "♻️爱刷┃短视",
+      "name": "爱刷短视",
       "type": 3,
       "api": "csp_SsspGuard",
       "searchable": 0,
@@ -64,7 +64,7 @@
     },
     {
       "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
+      "name": "AI剧弹幕",
       "type": 3,
       "api": "csp_AiDjGuard",
       "searchable": 1,
@@ -75,7 +75,7 @@
     },
     {
       "key": "seed",
-      "name": "💡聚剧┃四盘",
+      "name": "聚剧四盘",
       "type": 3,
       "api": "csp_SeedhubGuard",
       "searchable": 1,
@@ -87,7 +87,7 @@
     },
     {
       "key": "粤迷",
-      "name": "🦊粤迷┃港剧",
+      "name": "粤迷港剧",
       "type": 3,
       "api": "csp_MaiDuiDuiGuard",
       "searchable": 1,
@@ -98,7 +98,7 @@
     },
     {
       "key": "韩剧",
-      "name": "🐱韩迷┃外剧",
+      "name": "韩迷外剧",
       "type": 3,
       "api": "csp_HanquanGuard",
       "searchable": 1,
@@ -109,7 +109,7 @@
     },
     {
       "key": "光影",
-      "name": "🌞光影┃不卡",
+      "name": "光影不卡",
       "type": 3,
       "api": "csp_T4Guard",
       "searchable": 1,
@@ -121,7 +121,7 @@
     },
     {
       "key": "厂长",
-      "name": "📔厂长┃不卡",
+      "name": "厂长不卡",
       "type": 3,
       "api": "csp_NewCzGuard",
       "searchable": 1,
@@ -133,7 +133,7 @@
     },
     {
       "key": "立播",
-      "name": "🌟立播┃不卡",
+      "name": "立播不卡",
       "type": 3,
       "api": "csp_LibvioGuard",
       "searchable": 1,
@@ -148,7 +148,7 @@
     },
     {
       "key": "瓜子",
-      "name": "👀瓜子┃不卡",
+      "name": "瓜子不卡",
       "type": 3,
       "api": "csp_AppgzGuard",
       "searchable": 1,
@@ -159,7 +159,7 @@
     },
     {
       "key": "比特",
-      "name": "🍄比特┃不卡",
+      "name": "比特不卡",
       "type": 3,
       "api": "csp_BttwooGuard",
       "searchable": 1,
@@ -170,7 +170,7 @@
     },
     {
       "key": "花生",
-      "name": "🥜花生┃不卡",
+      "name": "花生不卡",
       "type": 3,
       "api": "csp_HuashuGuard",
       "searchable": 1,
@@ -181,7 +181,7 @@
     },
     {
       "key": "糯米",
-      "name": "🍓糯米┃秒播",
+      "name": "糯米秒播",
       "type": 3,
       "api": "csp_NmyswvGuard",
       "searchable": 1,
@@ -192,7 +192,7 @@
     },
     {
       "key": "文采",
-      "name": "💮文采┃秒播",
+      "name": "文采秒播",
       "type": 3,
       "api": "csp_JpysGuard",
       "searchable": 1,
@@ -204,7 +204,7 @@
     },
     {
       "key": "奶酪",
-      "name": "🧀奶酪┃秒播",
+      "name": "奶酪秒播",
       "type": 3,
       "api": "csp_T4Guard",
       "searchable": 1,
@@ -216,7 +216,7 @@
     },
     {
       "key": "剧迷",
-      "name": "🍊橘猫┃多线",
+      "name": "橘猫多线",
       "type": 3,
       "api": "csp_JumiTvGuard",
       "searchable": 1,
@@ -227,7 +227,7 @@
     },
     {
       "key": "热播",
-      "name": "📺热播┃多线",
+      "name": "热播多线",
       "type": 3,
       "api": "csp_AppTTGuard",
       "searchable": 1,
@@ -239,7 +239,7 @@
     },
     {
       "key": "风云",
-      "name": "☁️风云┃多线",
+      "name": "风云多线",
       "type": 3,
       "api": "csp_FyGuard",
       "searchable": 1,
@@ -254,7 +254,7 @@
     },
     {
       "key": "荐片",
-      "name": "🥝荐片┃多线",
+      "name": "荐片多线",
       "type": 3,
       "api": "csp_JPJGuard",
       "searchable": 1,
@@ -265,7 +265,7 @@
     },
     {
       "key": "皮蛋",
-      "name": "🏝皮蛋┃多线",
+      "name": "皮蛋多线",
       "type": 3,
       "api": "csp_PianDiGuard",
       "searchable": 1,
@@ -276,7 +276,7 @@
     },
     {
       "key": "新6V",
-      "name": "🧲新6V┃磁力",
+      "name": "新6V磁力",
       "type": 3,
       "api": "csp_SixVGuard",
       "searchable": 1,
@@ -288,7 +288,7 @@
     },
     {
       "key": "Dm84",
-      "name": "🚌巴士┃动漫",
+      "name": "巴士动漫",
       "type": 3,
       "api": "csp_Dm84Guard",
       "searchable": 1,
@@ -299,7 +299,7 @@
     },
     {
       "key": "多多",
-      "name": "🏀多多┃回放",
+      "name": "多多回放",
       "type": 3,
       "api": "csp_DoubaoGuard",
       "searchable": 0,
@@ -310,7 +310,7 @@
     },
     {
       "key": "吃瓜",
-      "name": "🏐吃瓜┃看球",
+      "name": "吃瓜看球",
       "type": 3,
       "api": "csp_LiveGzGuard",
       "searchable": 0,
@@ -321,7 +321,7 @@
     },
     {
       "key": "MTV",
-      "name": "🎶明星┃MV",
+      "name": "明星MV",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 0,
@@ -335,7 +335,7 @@
     },
     {
       "key": "有声小说",
-      "name": "🎧有声┃小说",
+      "name": "有声小说",
       "type": 3,
       "api": "csp_YueTingGuard",
       "searchable": 0,
@@ -346,7 +346,7 @@
     },
     {
       "key": "Aid",
-      "name": "🚑急救┃教学",
+      "name": "急救教学",
       "type": 3,
       "api": "csp_FirstAidGuard",
       "searchable": 0,
@@ -357,7 +357,7 @@
     },
     {
       "key": "ZPan",
-      "name": "🎈盘搜┃四盘",
+      "name": "盘搜四盘",
       "type": 3,
       "api": "csp_S_zpsGuard",
       "searchable": 1,
@@ -371,7 +371,7 @@
     },
     {
       "key": "JPan",
-      "name": "🦋易搜┃四盘",
+      "name": "易搜四盘",
       "type": 3,
       "api": "csp_S_zpsGuard",
       "searchable": 1,
@@ -385,7 +385,7 @@
     },
     {
       "key": "抠搜",
-      "name": "🌶️抠抠┃搜搜",
+      "name": "抠抠搜搜",
       "type": 3,
       "api": "csp_KkSsGuard",
       "searchable": 1,
@@ -399,7 +399,7 @@
     },
     {
       "key": "UC",
-      "name": "🌈优汐┃搜搜",
+      "name": "优汐搜搜",
       "type": 3,
       "api": "csp_UuSsGuard",
       "searchable": 1,
@@ -413,7 +413,7 @@
     },
     {
       "key": "Bili",
-      "name": "🅱哔哔合集┃弹幕",
+      "name": "哔哔合集弹幕",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 1,
@@ -427,7 +427,7 @@
     },
     {
       "key": "Biliych",
-      "name": "🅱哔哔演唱会┃弹幕",
+      "name": "哔哔演唱会弹幕",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 0,
@@ -441,7 +441,7 @@
     },
     {
       "key": "少儿教育",
-      "name": "📚少儿┃教育",
+      "name": "少儿教育",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 0,
@@ -455,7 +455,7 @@
     },
     {
       "key": "小学课堂",
-      "name": "📚小学┃课堂",
+      "name": "小学课堂",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 0,
@@ -469,7 +469,7 @@
     },
     {
       "key": "初中课堂",
-      "name": "📚初中┃课堂",
+      "name": "初中课堂",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 0,
@@ -483,7 +483,7 @@
     },
     {
       "key": "高中教育",
-      "name": "📚高中┃课堂",
+      "name": "高中课堂",
       "type": 3,
       "api": "csp_BiliGuard",
       "searchable": 0,
@@ -497,7 +497,7 @@
     },
     {
       "key": "push_agent",
-      "name": "🛴手机┃推送",
+      "name": "手机推送",
       "type": 3,
       "api": "csp_PushGuard",
       "searchable": 0,
@@ -522,7 +522,7 @@
     },
     {
       "key": "fty_KanqiuGuard",
-      "name": "⚽看球┃直播",
+      "name": "看球直播",
       "type": 3,
       "api": "csp_KanqiuGuard",
       "searchable": 1,
@@ -533,7 +533,7 @@
     },
     {
       "key": "fty_YGPGuard",
-      "name": "🚀叨观荐影┃预告片",
+      "name": "叨观荐影预告片",
       "type": 3,
       "api": "csp_YGPGuard",
       "searchable": 1,
