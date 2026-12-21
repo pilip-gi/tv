@@ -22,9 +22,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 30,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
+      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
     },
     {
       "key": "alllive",
@@ -141,10 +139,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 10,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "siteUrl": "https://www.libvio.pw/"
-      }
+      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\",\"siteUrl\":\"https://www.libvio.pw/\"}"
     },
     {
       "key": "瓜子",
@@ -247,10 +242,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "type": "video",
-        "name": "Fy"
-      }
+      "ext": "{\"type\":\"video\",\"name\":\"Fy\"}"
     },
     {
       "key": "荐片",
@@ -329,9 +321,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/5af5fbe12a88b7c45aa1c21e6551826c.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/5af5fbe12a88b7c45aa1c21e6551826c.txt\"}"
     },
     {
       "key": "有声小说",
@@ -365,9 +355,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "siteUrl": "http://107.173.211.148/"
-      }
+      "ext": "{\"siteUrl\":\"http://107.173.211.148/\"}"
     },
     {
       "key": "JPan",
@@ -379,9 +367,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "siteUrl": "https://so.252035.xyz/"
-      }
+      "ext": "{\"siteUrl\":\"https://so.252035.xyz/\"}"
     },
     {
       "key": "抠搜",
@@ -393,9 +379,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
+      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
     },
     {
       "key": "UC",
@@ -407,9 +391,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
+      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
     },
     {
       "key": "Bili",
@@ -421,9 +403,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt\"}"
     },
     {
       "key": "Biliych",
@@ -435,9 +415,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt\"}"
     },
     {
       "key": "少儿教育",
@@ -449,9 +427,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}"
     },
     {
       "key": "小学课堂",
@@ -463,9 +439,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}"
     },
     {
       "key": "初中课堂",
@@ -477,9 +451,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}"
     },
     {
       "key": "高中教育",
@@ -491,9 +463,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
-      }
+      "ext": "{\"json\":\"https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt\"}"
     },
     {
       "key": "push_agent",
@@ -505,9 +475,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
+      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
     },
     {
       "key": "fty_AppYsV2Guard",
