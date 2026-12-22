@@ -1,61 +1,15 @@
 {
   "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/mi.jar;md5;b1f59b2a269c8760d78e94e881fd1b74",
-  "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
-      "key": "文采",
-      "name": "💮文采┃秒播",
+      "key": "肥_csp_Jpys",
+      "name": "肥 金牌影视",
       "type": 3,
       "api": "csp_Jpys",
-      "timeout": 10,
-      "playerType": 1,
+      "ext": "https://y2s52n7.com",
+      "indexs": 1,
       "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://y2s52n7.com"
-    }
-  ],
-  "logo": "https://bdcache1-f1.v3mh.com/image/25-12-16/6941612717007.gif",
-  "hosts": [
-    "fiizvfck.top=cmcc.vvvv.ee",
-    "sub.ottiptv.cc=cmcc.vvvv.ee"
-  ],
-  "lives": [
-    {
-      "name": "Supprise",
-      "type": 0,
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
-      "playerType": 2
-    },
-    {
-      "name": "Kimentanm",
-      "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "虎牙一起看",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-      "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.5.0.0"
-    },
-    {
-      "name": "斗鱼一起看",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-      "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.5.0.0"
-    },
-    {
-      "name": "YY轮播",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-      "playerType": 2,
-      "timeout": 10,
-      "ua": "okHttp/Mod-1.5.0.0"
+      "quickSearch": 1
     }
   ]
 }
