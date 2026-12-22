@@ -2,14 +2,40 @@
   "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/mi.jar;md5;b1f59b2a269c8760d78e94e881fd1b74",
   "sites": [
     {
-      "key": "肥_csp_Jpys",
-      "name": "肥 金牌影视",
+      "key": "新_AppDramaPingguo",
+      "name": "新 苹果1080P",
       "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com",
-      "indexs": 1,
+      "api": "csp_AppDrama",
+      "ext": {
+        "appName": "小苹果",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "1",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      },
       "searchable": 1,
-      "quickSearch": 1
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1
+    },
+    {
+      "key": "新_Jianpian",
+      "name": "新 荐片1080P",
+      "type": 3,
+      "api": "csp_Jianpian",
+      "ext": {
+        "site": "https://api.ztcgi.com"
+      },
+      "searchable": 1,
+      "quickSearch": 0,
+      "indexs": 1
     }
   ]
 }
