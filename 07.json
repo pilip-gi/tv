@@ -1,0 +1,18 @@
+{
+  "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/A4A.jar;md5;3f1a1630f9be8c934898cf5d4952cc08",
+  "sites": [
+    {
+      "key": "文采",
+      "name": "💮文采┃秒播",
+      "type": 3,
+      "api": "csp_JpysGuard",
+      "timeout": 10,
+      "playerType": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "indexs": 1
+    }
+  ]
+}
