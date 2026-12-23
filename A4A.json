@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/A4A.jar;md5;dc15cf0d98e737faba5872220a87154d",
+  "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/A4A.jar;md5;eca0e99c3a36e318c06466777d6ec37f",
   "sites": [
     {
       "key": "点我切源",
@@ -11,18 +11,6 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15
-    },
-    {
-      "key": "玩偶",
-      "name": "玩偶哥哥4K弹幕",
-      "type": 3,
-      "api": "csp_WoGGGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 30,
-      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
     },
     {
       "key": "alllive",
@@ -70,18 +58,6 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15
-    },
-    {
-      "key": "seed",
-      "name": "聚剧四盘",
-      "type": 3,
-      "api": "csp_SeedhubGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 15,
-      "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5"
     },
     {
       "key": "粤迷",
@@ -139,7 +115,7 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 10,
-      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\",\"siteUrl\":\"https://www.libvio.pw/\"}"
+      "ext": "{\"siteUrl\":\"https://www.libvio.pw/\"}"
     },
     {
       "key": "瓜子",
@@ -208,17 +184,6 @@
       "indexs": 1,
       "timeout": 15,
       "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
-    },
-    {
-      "key": "剧迷",
-      "name": "橘猫多线",
-      "type": 3,
-      "api": "csp_JumiTvGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 10
     },
     {
       "key": "热播",
@@ -344,54 +309,6 @@
       "filterable": 1,
       "indexs": 1,
       "timeout": 15
-    },
-    {
-      "key": "ZPan",
-      "name": "盘搜四盘",
-      "type": 3,
-      "api": "csp_S_zpsGuard",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 15,
-      "ext": "{\"siteUrl\":\"http://107.173.211.148/\"}"
-    },
-    {
-      "key": "JPan",
-      "name": "易搜四盘",
-      "type": 3,
-      "api": "csp_S_zpsGuard",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 15,
-      "ext": "{\"siteUrl\":\"https://so.252035.xyz/\"}"
-    },
-    {
-      "key": "抠搜",
-      "name": "抠抠搜搜",
-      "type": 3,
-      "api": "csp_KkSsGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 15,
-      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
-    },
-    {
-      "key": "UC",
-      "name": "优汐搜搜",
-      "type": 3,
-      "api": "csp_UuSsGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "indexs": 1,
-      "timeout": 15,
-      "ext": "{\"Cloud-drive\":\"tvfan/Cloud-drive.txt\"}"
     },
     {
       "key": "Bili",
