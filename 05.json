@@ -1,18 +1,3 @@
 {
-  "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/test4.jar;md5;654b8366ac54fa210cf4a8351a2660bd",
-  "sites": [
-    {
-      "key": "文采",
-      "name": "💮文采┃秒播",
-      "type": 3,
-      "api": "csp_JpysGuard",
-      "timeout": 10,
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "indexs": 1
-    }
-  ]
+    "spider": "https://gh-proxy.org/raw.githubusercontent.com/pilip-gi/tv/refs/heads/main/test4.jar;md5;551d9a9afb1a3c328b36c14ce8e81abe"
 }
